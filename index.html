@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akshata PM — Portfolio, Resume &amp; Bio-data</title>
+  <meta name="description" content="Akshata PM — B.Tech CSE Student &amp; Aspiring Web Developer from Shivamogga, Karnataka. BCSL504 Web Technology Lab Assignment 1.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Akshata PM</span>
+        <span class="brand-sub">BCSL504 Web Technology Lab</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+        <a href="resume.html" class="nav-link" data-page="resume.html">Resume</a>
+        <a href="biodata.html" class="nav-link" data-page="biodata.html">Bio-data</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-meta-bar">
+          <span>B.Tech CSE &bull; 5th Semester</span>
+          <span>Shivamogga, Karnataka</span>
+        </div>
+
+        <h1 class="hero-display-title">Portfolio</h1>
+
+        <div class="hero-grid">
+          <div class="hero-left reveal">
+            <span class="status-pill">
+              <span class="dot"></span>
+              Aspiring Web Developer
+            </span>
+            <h2 class="hero-headline">
+              B.Tech CSE Student &amp; <em>Aspiring Web Developer</em>
+            </h2>
+            <div class="hero-actions">
+              <a href="resume.html" class="btn btn-primary">View Resume</a>
+              <a href="biodata.html" class="btn">Bio-data</a>
+            </div>
+            <p class="hero-signature">Akshata PM</p>
+          </div>
+
+          <div class="hero-portrait-wrap reveal">
+            <figure class="portrait-frame">
+              <img src="profile.jpg" alt="Portrait of Akshata PM" class="portrait-img">
+              <figcaption class="portrait-caption">
+                <span>Akshata PM</span>
+                <span>B.Tech CSE</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="hero-right reveal">
+            <p class="hero-bio">
+              Currently pursuing B.Tech in Computer Science &amp; Engineering (5th Semester). Passionate about building structured, responsive web applications with clean HTML5, CSS3, JavaScript, Python, and SQL.
+            </p>
+            <div class="hero-location">
+              <span>Based In</span>
+              <strong>Shivamogga, Karnataka</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project Showcase -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Selected Work <span class="eyebrow-star">&#10022;</span></span>
+            <h2 class="section-title">Featured Project &amp; Academic Dossier</h2>
+          </div>
+          <a href="resume.html" class="section-link">Explore Full Resume &rarr;</a>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-num">01</span>
+              <span class="project-type">Featured Application</span>
+            </div>
+            <div class="project-preview">
+              <span class="project-preview-kicker">Campus Transport Management</span>
+              <h3 class="project-title">College Bus Allocation System</h3>
+            </div>
+            <p class="project-desc">
+              Web-based application to manage student route assignments, boarding stops, seat capacity, and commute records with structured data tracking.
+            </p>
+            <div class="tag-row">
+              <span class="tag">HTML5 &amp; CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">SQL</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-num">02</span>
+              <span class="project-type">BCSL504 Lab</span>
+            </div>
+            <div class="project-preview">
+              <span class="project-preview-kicker">Curriculum Vitae</span>
+              <h3 class="project-title">Interactive Resume &amp; Print View</h3>
+            </div>
+            <p class="project-desc">
+              Dedicated academic and technical resume presenting education milestones, core skills, and project architecture with clean PDF print styling.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Responsive Grid</span>
+              <span class="tag">jQuery</span>
+              <span class="tag">@media print</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-num">03</span>
+              <span class="project-type">Personal Dossier</span>
+            </div>
+            <div class="project-preview">
+              <span class="project-preview-kicker">Structured Record</span>
+              <h3 class="project-title">Personal Bio-data &amp; Contact Table</h3>
+            </div>
+            <p class="project-desc">
+              Semantic HTML5 bio-data table detailing academic branch, languages known (English, Hindi, Kannada), location, and verified contact records.
+            </p>
+            <div class="tag-row">
+              <span class="tag">HTML5 Tables</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">PDF Export</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow / Process & Technical Stack -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="split-grid">
+          <div class="panel reveal">
+            <div class="panel-header">
+              <span class="eyebrow">My Process <span class="eyebrow-star">&#10022;</span></span>
+              <span class="project-type">Workflow</span>
+            </div>
+            <ol class="process-list">
+              <li class="process-item">
+                <span class="process-num">01</span>
+                <div>
+                  <h3 class="process-title">Discover</h3>
+                  <p class="process-text">Understand user workflows, academic or campus requirements, and data constraints.</p>
+                </div>
+              </li>
+              <li class="process-item">
+                <span class="process-num">02</span>
+                <div>
+                  <h3 class="process-title">Structure</h3>
+                  <p class="process-text">Plan semantic HTML5 markup and relational SQL schemas for clean data organization.</p>
+                </div>
+              </li>
+              <li class="process-item">
+                <span class="process-num">03</span>
+                <div>
+                  <h3 class="process-title">Design</h3>
+                  <p class="process-text">Craft responsive CSS3 layouts with clear visual hierarchy across desktop and mobile.</p>
+                </div>
+              </li>
+              <li class="process-item">
+                <span class="process-num">04</span>
+                <div>
+                  <h3 class="process-title">Develop</h3>
+                  <p class="process-text">Implement interactive logic using JavaScript, jQuery, and Python backend fundamentals.</p>
+                </div>
+              </li>
+              <li class="process-item">
+                <span class="process-num">05</span>
+                <div>
+                  <h3 class="process-title">Deliver</h3>
+                  <p class="process-text">Version control with Git &amp; GitHub and verify cross-browser &amp; print-ready output.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="panel reveal">
+            <div class="panel-header">
+              <span class="eyebrow">Technical Stack <span class="eyebrow-star">&#10022;</span></span>
+              <span class="project-type">Core Skills</span>
+            </div>
+            <div class="skills-grid">
+              <div class="skill-tile">
+                <span class="skill-name">HTML5 &amp; CSS3</span>
+                <span class="skill-meta">Semantic markup, Flexbox, Grid, Print CSS</span>
+              </div>
+              <div class="skill-tile">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-meta">DOM manipulation, jQuery &amp; UI events</span>
+              </div>
+              <div class="skill-tile">
+                <span class="skill-name">Python</span>
+                <span class="skill-meta">Problem solving &amp; scripting fundamentals</span>
+              </div>
+              <div class="skill-tile">
+                <span class="skill-name">SQL</span>
+                <span class="skill-meta">Relational schemas, queries &amp; records</span>
+              </div>
+              <div class="skill-tile">
+                <span class="skill-name">Git &amp; GitHub</span>
+                <span class="skill-meta">Version control &amp; GitHub Pages hosting</span>
+              </div>
+              <div class="skill-tile">
+                <span class="skill-name">Languages</span>
+                <span class="skill-meta">English, Hindi, Kannada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Highlights -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Academic Foundation <span class="eyebrow-star">&#10022;</span></span>
+            <h2 class="section-title">Education Highlights</h2>
+          </div>
+          <a href="biodata.html" class="section-link">View Bio-data &rarr;</a>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card reveal">
+            <span class="eyebrow">Undergraduate</span>
+            <p class="edu-score">5th Sem</p>
+            <p class="edu-desc">B.Tech in Computer Science &amp; Engineering (CSE)</p>
+          </div>
+          <div class="edu-card reveal">
+            <span class="eyebrow">Pre-University (PU)</span>
+            <p class="edu-score">84%</p>
+            <p class="edu-desc">Pre-University Board Examination</p>
+          </div>
+          <div class="edu-card reveal">
+            <span class="eyebrow">SSLC / 10th</span>
+            <p class="edu-score">82%</p>
+            <p class="edu-desc">Secondary School Leaving Certificate</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="cta-section" id="contact">
+      <div class="container">
+        <div class="cta-grid reveal">
+          <div>
+            <h2 class="cta-heading">
+              Let&rsquo;s Build
+              <span>Meaningful Web Experiences</span>
+            </h2>
+            <div class="hero-actions" style="margin-top: 1.5rem;">
+              <a href="mailto:Akshathapm28@gmail.com" class="btn btn-primary">Send an Email</a>
+              <a href="resume.html" class="btn">Print Resume</a>
+            </div>
+          </div>
+
+          <div class="cta-contact-list">
+            <div class="cta-contact-item">
+              <span class="cta-contact-label">Email</span>
+              <a href="mailto:Akshathapm28@gmail.com" class="cta-contact-value">Akshathapm28@gmail.com</a>
+            </div>
+            <div class="cta-contact-item">
+              <span class="cta-contact-label">Phone</span>
+              <a href="tel:8762083025" class="cta-contact-value">8762083025</a>
+            </div>
+            <div class="cta-contact-item">
+              <span class="cta-contact-label">Location</span>
+              <span class="cta-contact-value">Shivamogga, Karnataka</span>
+            </div>
+          </div>
+
+          <div class="cta-thumb">
+            <img src="profile.jpg" alt="Akshata PM portrait thumbnail">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Akshata PM &bull; BCSL504 Web Technology Lab</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
